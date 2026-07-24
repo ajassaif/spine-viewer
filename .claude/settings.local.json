@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(node probe.mjs MediaRecorder rawDataURIs runtimeSeries)",
+      "Bash(node probe.mjs 'versionLabel')",
+      "Bash(npm -v)",
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm --yes)",
+      "Bash(npm install *)",
+      "Bash(node scripts/download-spine-runtimes.mjs)",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const g=require\\('gifenc'\\); console.log\\('exports:',Object.keys\\(g\\)\\); const e=g.GIFEncoder\\(\\); console.log\\('encoder:',Object.keys\\(e\\)\\);\")",
+      "Bash(npm run *)"
+    ]
+  }
+}

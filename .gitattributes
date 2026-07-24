@@ -1,0 +1,11 @@
+# Normalize line endings so the repo stays LF regardless of contributor OS.
+* text=auto eol=lf
+
+# Treat vendored runtimes and binary assets as binary (no EOL conversion).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico binary
+public/vendor/** binary

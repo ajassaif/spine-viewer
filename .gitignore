@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+build/
+.DS_Store
+*.pem
+.env*
+!.env.example
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Unrelated Suma Soft deck toolchain that happens to live in this folder
+sumasoft_deck/
+
+# Esoteric Software assets — proprietary, not redistributed in a public repo.
+# Runtimes are refetched with `npm run vendor:spine`; samples are test fixtures.
+public/vendor/spine/
+public/samples/
